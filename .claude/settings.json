@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|MultiEdit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"const p=require('path'),u=require('url');import(u.pathToFileURL(p.join(process.env.CLAUDE_PROJECT_DIR||process.cwd(),'.claude','hooks','lint-changed.mjs')).href)\""
+          }
+        ]
+      }
+    ]
+  },
+  "extraKnownMarketplaces": {
+    "frontend-team": {
+      "source": {
+        "source": "github",
+        "repo": "mani-applab/frontend-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "frontend-core@frontend-team": true
+  }
+}

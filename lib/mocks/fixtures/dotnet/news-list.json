@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": 42,
+      "slug": "ministers-visit-doha-schools",
+      "title": "Minister’s visit to Doha schools",
+      "summary": "The minister visited three schools to review the new curriculum.",
+      "body": "<p>The minister visited three schools to review the new curriculum.</p>",
+      "publishedAtUtc": "2026-10-01T08:00:00Z",
+      "image": { "url": "/media/visit.jpg", "altText": "The minister talking with students" }
+    },
+    {
+      "id": 43,
+      "slug": "new-term-dates",
+      "title": "New term dates announced",
+      "summary": null,
+      "body": "<p>Term starts on 4 January.</p>",
+      "publishedAtUtc": "2026-09-28T06:30:00Z",
+      "image": null
+    }
+  ],
+  "totalCount": 2,
+  "page": 1,
+  "pageSize": 10
+}

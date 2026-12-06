@@ -1,0 +1,28 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#sites('example')/lists('news')/items",
+  "value": [
+    {
+      "id": "7",
+      "createdDateTime": "2026-09-30T12:00:00Z",
+      "fields": {
+        "Title": "Minister’s visit to Doha schools",
+        "Slug": "ministers-visit-doha-schools",
+        "Summary": "The minister visited three schools to review the new curriculum.",
+        "Body": "<div class=\"ExternalClassA1B2C3\"><p>The minister visited three schools to review the new curriculum.</p></div>",
+        "PublishedDate": "2026-10-01T08:00:00Z",
+        "Image": "{\"type\":\"thumbnail\",\"fileName\":\"visit.jpg\",\"serverUrl\":\"https://example.sharepoint.com\",\"serverRelativeUrl\":\"/media/visit.jpg\"}",
+        "ImageAlt": "The minister talking with students"
+      }
+    },
+    {
+      "id": "8",
+      "createdDateTime": "2026-09-27T12:00:00Z",
+      "fields": {
+        "Title": "New term dates announced",
+        "Slug": "new-term-dates",
+        "Body": "<div class=\"ExternalClassD4E5F6\"><p>Term starts on 4 January.</p></div>",
+        "PublishedDate": "2026-09-28T06:30:00Z"
+      }
+    }
+  ]
+}

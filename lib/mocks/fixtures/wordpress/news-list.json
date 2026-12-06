@@ -1,0 +1,23 @@
+[
+  {
+    "id": 42,
+    "slug": "ministers-visit-doha-schools",
+    "date_gmt": "2026-10-01T08:00:00",
+    "title": { "rendered": "Minister&#8217;s visit to Doha schools" },
+    "excerpt": { "rendered": "<p>The minister visited three schools to review the new curriculum.</p>\n", "protected": false },
+    "content": { "rendered": "\n<p>The minister visited three schools to review the new curriculum.</p>\n", "protected": false },
+    "_embedded": {
+      "wp:featuredmedia": [
+        { "id": 900, "source_url": "https://cms.example.qa/media/visit.jpg", "alt_text": "The minister talking with students" }
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "slug": "new-term-dates",
+    "date_gmt": "2026-09-28T06:30:00",
+    "title": { "rendered": "New term dates announced" },
+    "excerpt": { "rendered": "", "protected": false },
+    "content": { "rendered": "\n<p>Term starts on 4 January.</p>\n", "protected": false }
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "name": "@applab/next-kit",
+  "version": "1.1.0",
+  "description": "Shared code every project from nextjs-starter uses and keeps updated: security helpers and the CSP-report and Web Vitals routes. Projects install it from GitHub; they never edit it.",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./security/rate-limit": "./src/security/rate-limit.ts",
+    "./security/secret": "./src/security/secret.ts",
+    "./csp-report": "./src/csp-report.ts",
+    "./vitals": "./src/vitals.ts"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "exports:record": "node scripts/record-exports.mjs",
+    "release": "node scripts/release.mjs"
+  },
+  "peerDependencies": {
+    "server-only": "0.0.1",
+    "zod": ">=4"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "server-only": "0.0.1",
+    "typescript": "5.9.3",
+    "vitest": "5.0.4",
+    "zod": "4.6.7",
+    "vite": "8.3.4"
+  },
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "packageManager": "pnpm@12.6.0",
+  "bin": {
+    "next-kit-update": "./bin/kit-update.mjs",
+    "next-kit-updates": "./bin/updates.mjs"
+  }
+}

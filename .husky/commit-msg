@@ -1,0 +1,2 @@
+# Cross-platform git hooks (Husky runs them with Git's own sh on every OS).
+node scripts/check-commit-msg.mjs "$1"

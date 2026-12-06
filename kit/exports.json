@@ -1,0 +1,20 @@
+{
+  "major": 1,
+  "exports": {
+    "./security/rate-limit": [
+      "clientIp",
+      "rateLimit",
+      "resetRateLimits"
+    ],
+    "./security/secret": [
+      "secretMatches"
+    ],
+    "./csp-report": [
+      "POST",
+      "toViolations"
+    ],
+    "./vitals": [
+      "POST"
+    ]
+  }
+}

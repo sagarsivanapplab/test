@@ -1,0 +1,16 @@
+# Same line endings on every OS. Without this, Git for Windows can check files out with CRLF, which
+# breaks the Husky hook scripts ("sh\r: not found") and makes Prettier rewrite whole files.
+* text=auto eol=lf
+
+# Binary files — never touch.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.pdf binary
+*.zip binary
